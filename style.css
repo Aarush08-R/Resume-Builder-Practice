@@ -1,0 +1,354 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* header part */
+.main-header{
+    background-color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px;
+}
+
+/* now flex items(children) */
+.main-header h1{
+    margin: 0;
+    font-size: 25px;
+}
+
+.main-header p {
+    margin: 5px 0 0;
+    color: #64748b;
+}
+
+#download{
+    background-color: #476cbc;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 100px;
+    /* It will turn it into finger when hovering over the button */
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#download:hover{
+    background-color: #1d4ed8;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 25px;
+    padding: 25px;
+    align-items: start;
+}
+
+.form h2,
+.preview-heading h2 {
+    margin-top: 0;
+}
+
+/* form cards */
+.form-card{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px;
+}
+
+.form-card h3{
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #1e293b;
+}
+
+/* input areas of the form */
+
+.form-card label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-card input,
+.form-card textarea,
+.form-card select{
+    /* to make the boxes seem full length within the parent */
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    /* inherit means will be same as parent */
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-card input:focus,
+.form-card textarea:focus,
+.form-card select:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
+.form-card textarea{
+    /* specify whether the element is resizable by us */
+    /* It is because if user writes more than the area that's why */
+    resize: vertical;
+}
+
+/* ADD BUTTONS */
+.add-btn{
+    background-color: #f2f6fb;
+    color: #1d4ed8;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background-color: #a9c6f9;
+}
+
+/* DYNAMIC ENTRY CARDS */
+/* created in javascript */
+.entry-card {
+    background-color: #f8fafc;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.entry-card h4 {
+    margin: 0 0 12px;
+}
+
+.remove-btn {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #fecaca;
+}
+
+/* preview part */
+
+.preview-heading{
+    margin-bottom: 15px;
+}
+
+.preview-heading span{
+    font-size: 14px;
+    color: #64748b;
+}
+
+.resume{
+    background-color: white;
+    /* will keep the height to a definite level */
+    min-height: 800px;
+    padding: 40px;
+    box-shadow: 0 3px 15px;
+    /* for case when text not fit the line */
+    overflow-wrap: anywhere;
+}
+
+/* resume header */
+.resume-header {
+    text-align: center;
+    /* To get the blue line */
+    border-bottom: 2px solid var(--accent-color, #2563eb);
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+}
+
+.resume-header h2 {
+    color: var(--accent-color, #2563eb);
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    font-size: 12px;
+    color: #475569;
+}
+
+/* RESUME SECTIONS */
+
+.resume-section {
+    margin-bottom: 25px;
+}
+
+.resume-section h2 {
+    color: var(--accent-color, #2563eb);
+    font-size: 18px;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 7px;
+    margin-bottom: 12px;
+}
+
+.resume-section p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.resume-section ul {
+    padding-left: 20px;
+}
+
+.resume-section li {
+    font-size: 14px;
+    margin-bottom: 7px;
+    line-height: 1.6;
+}
+
+.resume-entry {
+    margin-bottom: 15px;
+}
+
+.resume-entry h3 {
+    font-size: 14px;
+    margin: 0 0 5px;
+}
+
+.resume-entry p {
+    margin: 3px 0;
+}
+
+/* !important gives the css property the highest priority overriding */
+/* inline css styles, etc. */
+.entry-date {
+    color: #64748b !important;
+    font-size: 12px !important;
+}
+.empty-message {
+    color: #94a3b8 !important;
+    font-style: italic;
+}
+
+/* now we will create the template */
+
+.template-one{
+    border-top: 7px solid var(--accent-color, #2563eb);
+}
+
+.template-one .resume-header{
+    text-align: center;
+}
+
+.template-two {
+    border-left: 9px solid var(--accent-color, #2563eb);
+}
+
+.template-two .resume-header {
+    text-align: left;
+}
+.template-two .resume-section h2 {
+    border-bottom: 2px solid var(--accent-color, #2563eb);
+    display: inline-block;
+    min-width: 40%;
+}
+
+/* for responsiveness */
+@media (max-width:900px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+    .preview-section{
+        margin-top: 10px;
+    }
+}
+
+@media (max-width:500px){
+    .main-header{
+        padding: 15px;
+        gap: 12px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container{
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .form-card{
+        padding: 15px;
+    }
+
+    .resume{
+        padding:20px;
+    }
+
+    .resume-header h2{
+        font-size: 21px;
+    }
+}
+
+/* Print and PDF settings */
+@page{
+    size: A4;
+    margin: 12mm;
+}
+
+@media print{
+    body{
+        background: white;
+        margin: 0;
+    }
+
+    .main-header,
+    .form,
+    .preview-heading {
+        display: none;
+    }
+
+    .container {
+        display: block;
+        padding: 0;
+        margin: 0;
+    }
+
+    .preview-section {
+        margin: 0;
+        padding: 0;
+    }
+
+    .resume {
+        width: 100%;
+        min-height: 0;
+        padding: 0;
+        margin: 0;
+        box-shadow: none;
+        border-top: none;
+        border-left: none;
+    }
+
+    .resume-section {
+        break-inside: avoid;
+    }
+}
